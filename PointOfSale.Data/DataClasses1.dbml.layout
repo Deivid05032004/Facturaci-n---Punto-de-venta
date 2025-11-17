@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 9.375" name="DataClasses1">
+  <DataContextMoniker Name="/DataClasses1DataContext" />
+  <nestedChildShapes>
+    <classShape Id="e079fd1c-f22b-4a40-96ad-5d0cb6363747" absoluteBounds="0.75, 1, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/DataClasses1DataContext/Customer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="feef8f3e-283b-4162-a60b-0331ee382308" absoluteBounds="0.765, 1.46, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d85d60fc-a6d7-450e-a3ad-d829528b6b14" absoluteBounds="3.5, 1.375, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DataClasses1DataContext/HeadBoard_Sale" />
+      <nestedChildShapes>
+        <elementListCompartment Id="acee47c0-6908-4d54-a34d-98207f213567" absoluteBounds="3.515, 1.835, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f92e736f-6392-4005-a542-0f4ba6a5445a" absoluteBounds="3.5, 5.125, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/DataClasses1DataContext/Product" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8fe574a9-c4a5-491b-992c-3c3fcd0f5155" absoluteBounds="3.515, 5.585, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="95385203-2100-4dd9-821d-d959bf0037aa" absoluteBounds="6.25, 1.125, 2, 1.9631982421875003">
+      <DataClassMoniker Name="/DataClasses1DataContext/Sale_Detail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b1d2e660-5eff-48f5-a4f1-730519189235" absoluteBounds="6.265, 1.585, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 2.16429768880208); (3.5 : 2.16429768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Customer/Customer_HeadBoard_Sale" />
+      <nodes>
+        <classShapeMoniker Id="e079fd1c-f22b-4a40-96ad-5d0cb6363747" />
+        <classShapeMoniker Id="d85d60fc-a6d7-450e-a3ad-d829528b6b14" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 2.16429768880208); (6.25 : 2.16429768880208)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/DataClasses1DataContext/HeadBoard_Sale/HeadBoard_Sale_Sale_Detail" />
+      <nodes>
+        <classShapeMoniker Id="d85d60fc-a6d7-450e-a3ad-d829528b6b14" />
+        <classShapeMoniker Id="95385203-2100-4dd9-821d-d959bf0037aa" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 5.125); (5.875 : 4.75); (5.875 : 2.10659912109375); (6.25 : 2.10659912109375)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Product/Product_Sale_Detail" />
+      <nodes>
+        <classShapeMoniker Id="f92e736f-6392-4005-a542-0f4ba6a5445a" />
+        <classShapeMoniker Id="95385203-2100-4dd9-821d-d959bf0037aa" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="7a5e61a6-04d5-49d5-801b-0cd359f8a408" absoluteBounds="8.625, 3.375, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/DataClasses1DataContext/vw_SalesHistoryDetail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2b8cd4e9-213c-482b-995b-f243ae6c29ab" absoluteBounds="8.64, 3.835, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="17b2022f-65c2-4f4e-ad7f-6ed3d713f915" absoluteBounds="6, 7, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataClasses1DataContext/vw_SalesHistorySummary" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5ff57ef4-501d-4faf-affe-9b17e52b80cd" absoluteBounds="6.015, 7.4600000000000009, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

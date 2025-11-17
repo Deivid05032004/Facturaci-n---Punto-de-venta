@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "PointOfSale.Presentation/1.0.0": {
+        "dependencies": {
+          "PointOfSale.Business": "1.0.0",
+          "PointOfSale.Entities": "1.0.0"
+        },
+        "runtime": {
+          "PointOfSale.Presentation.dll": {}
+        }
+      },
+      "PointOfSale.Business/1.0.0": {
+        "dependencies": {
+          "PointOfSale.Data": "1.0.0",
+          "PointOfSale.Entities": "1.0.0"
+        },
+        "runtime": {
+          "PointOfSale.Business.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PointOfSale.Data/1.0.0": {
+        "dependencies": {
+          "PointOfSale.Entities": "1.0.0"
+        },
+        "runtime": {
+          "PointOfSale.Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PointOfSale.Entities/1.0.0": {
+        "runtime": {
+          "PointOfSale.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PointOfSale.Presentation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PointOfSale.Business/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PointOfSale.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PointOfSale.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

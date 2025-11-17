@@ -1,0 +1,12 @@
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Business.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Business.pdb
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\obj\Debug\PointOfSale.Business.csproj.AssemblyReference.cache
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\obj\Debug\PointOfSale.Business.csproj.CoreCompileInputs.cache
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\obj\Debug\PointOfSale.Business.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\obj\Debug\PointOfSale.Business.pdb
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Data.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Entities.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Data.pdb
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Data.dll.config
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\bin\Debug\PointOfSale.Entities.pdb
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Business\obj\Debug\PointOfS.F8E62A91.Up2Date

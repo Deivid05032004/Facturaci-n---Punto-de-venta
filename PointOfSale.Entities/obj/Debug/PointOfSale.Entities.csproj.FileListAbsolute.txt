@@ -1,0 +1,6 @@
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Entities\obj\Debug\PointOfSale.Entities.csproj.AssemblyReference.cache
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Entities\obj\Debug\PointOfSale.Entities.csproj.CoreCompileInputs.cache
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Entities\bin\Debug\PointOfSale.Entities.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Entities\bin\Debug\PointOfSale.Entities.pdb
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Entities\obj\Debug\PointOfSale.Entities.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\PointOfSale.Entities\obj\Debug\PointOfSale.Entities.pdb

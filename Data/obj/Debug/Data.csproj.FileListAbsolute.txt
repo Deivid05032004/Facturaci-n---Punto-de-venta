@@ -1,0 +1,6 @@
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\Data\bin\Debug\Data.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\Data\bin\Debug\Data.pdb
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\Data\obj\Debug\Data.csproj.AssemblyReference.cache
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\Data\obj\Debug\Data.csproj.CoreCompileInputs.cache
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\Data\obj\Debug\Data.dll
+C:\Users\MY PC\Documents\Tecnologia y Desarrollo Web\Programas en Visual Studio\AIExercices_CleanArch\PointOfSaleWeb\Data\obj\Debug\Data.pdb
